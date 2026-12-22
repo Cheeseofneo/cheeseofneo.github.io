@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page not found</title>
+    <script>
+      const redirects = new Map([
+        ["/posts/2025/10/blog2", "/posts/bugs-detector/"],
+        ["/posts/2025/10/blog1", "/posts/tutorial-for-diffusion/"],
+        ["/posts/2025/09/blog2", "/posts/methods-for-consistent-generation-of-long-video/"],
+        ["/posts/2025/09/blog1", "/posts/mingw-vscode-使用-matplotlibcpp-库/"]
+      ]);
+      const target = redirects.get(location.pathname.replace(/\/(index\.html)?$/, ""));
+      if (target) {
+        location.replace(target + location.search + location.hash);
+      }
+    </script>
+    <link rel="stylesheet" href="/assets/css/main.css">
+  </head>
+  <body>
+    <main class="page">
+      <h1>Page not found</h1>
+      <a href="/#blog">Browse blog posts</a>
+    </main>
+  </body>
+</html>

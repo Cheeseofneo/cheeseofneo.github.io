@@ -128,25 +128,25 @@
       "title": "Bugs Detector",
       "date": "2025-10-09",
       "displayDate": "2025.10",
-      "url": "posts/2025/10/blog2/"
+      "url": "posts/bugs-detector/"
     },
     {
       "title": "Tutorial for Diffusion",
       "date": "2025-10-07",
       "displayDate": "2025.10",
-      "url": "posts/2025/10/blog1/"
+      "url": "posts/tutorial-for-diffusion/"
     },
     {
       "title": "Methods for consistent generation of long video",
       "date": "2025-09-21",
       "displayDate": "2025.09",
-      "url": "posts/2025/09/blog2/"
+      "url": "posts/methods-for-consistent-generation-of-long-video/"
     },
     {
       "title": "Mingw+VSCode 使用 matplotlibcpp 库",
       "date": "2025-09-03",
       "displayDate": "2025.09",
-      "url": "posts/2025/09/blog1/"
+      "url": "posts/mingw-vscode-使用-matplotlibcpp-库/"
     }
   ]
 }
