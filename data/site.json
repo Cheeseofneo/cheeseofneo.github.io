@@ -125,6 +125,12 @@
   "service": "ICLR, SigGraph, ToG, ICASSP Reviewer.",
   "posts": [
     {
+     "title": "For the future",
+     "date": "2026-12-22",
+     "displayDate": "2026.12",
+     "url": "posts/For The Future/"
+    },
+    {
       "title": "Bugs Detector",
       "date": "2025-10-09",
       "displayDate": "2025.10",
