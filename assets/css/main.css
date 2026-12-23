@@ -359,6 +359,14 @@ img {
   margin-left: auto;
 }
 
+.collaboration-map {
+  display: block;
+  width: 100%;
+  height: clamp(300px, 46vh, 420px);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
 .page {
   width: min(100% - 40px, 760px);
   margin: 0 auto;

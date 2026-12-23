@@ -1,6 +1,6 @@
 # Collaboration Map
 
-首页侧栏链接到 `/collaboration-map/`。旧入口 `/talkmap/map.html` 会跳转到这里。原来的演讲地图脚本已停用，运行它们会覆盖旧入口。
+首页在 Blog 下方嵌入 `/collaboration-map/`，地图只显示机构和城市。旧入口 `/talkmap/map.html` 仍会跳转到地图。原来的演讲地图脚本已停用，运行它们会覆盖旧入口。
 
 ## 添加合作者
 
