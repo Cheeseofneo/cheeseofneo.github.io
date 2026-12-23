@@ -44,6 +44,10 @@
       {
         "label": "Publications",
         "url": "index.html#publications"
+      },
+      {
+        "label": "Collaboration Map",
+        "url": "collaboration-map/"
       }
     ]
   },
@@ -66,6 +70,15 @@
     }
   ],
   "publications": [
+    {
+      "title": "DexterNO: Physical Operator Guided Action Inference for Dexterous Manipulation",
+      "authors": "Zheng Wang, Hideki Nakayama",
+      "venue": "Under review",
+      "year": "2026",
+      "badge": "",
+      "image": "images/dexterno.png",
+      "links": []
+    },
     {
       "title": "MotionCore: A Latent Neural Simulator for Video Generation with Rigid-Body Dynamics",
       "authors": "Zheng Wang, Zhengwei Gong, Yuanzhi Liang, Haibin Huang, Chi Zhang",

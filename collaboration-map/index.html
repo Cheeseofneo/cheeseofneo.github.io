@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Collaboration Map | Neo Wang</title>
+    <link rel="icon" href="../images/icon.png">
+    <script src="../assets/js/theme-toggle.js"></script>
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+    <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script defer src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script defer src="map.js"></script>
+    <style>
+      #map { height: clamp(320px, 50vh, 480px); border: 1px solid var(--border); border-radius: 8px; }
+      #institutions { list-style: none; padding: 0; }
+      #institutions li { padding: 14px 0; border-bottom: 1px solid var(--border); }
+      #institutions button { font: inherit; font-weight: 600; color: var(--text); background: none; padding: 0; border: none; cursor: pointer; text-align: left; }
+      #institutions button:hover { color: var(--link); }
+      .place { color: var(--muted); font-size: .9rem; }
+    </style>
+  </head>
+  <body>
+    <nav class="top-nav" aria-label="Primary navigation">
+      <a href="../">Home</a>
+      <a href="../#publications">Publications</a>
+      <button class="theme-toggle" type="button" data-theme-toggle>Dark</button>
+    </nav>
+    <main class="page">
+      <h1>Collaboration Map</h1>
+      <p>Selected co-authors and their public Google Scholar affiliations. Locations are approximate and come from the <a href="https://ror.org/">Research Organization Registry</a>.</p>
+      <p id="status" role="status">Loading institutions…</p>
+      <div id="map" aria-label="Map of collaborating institutions" hidden></div>
+      <ul id="institutions"></ul>
+    </main>
+  </body>
+</html>

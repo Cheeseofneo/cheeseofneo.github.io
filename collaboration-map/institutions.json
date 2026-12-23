@@ -1,0 +1,46 @@
+{
+  "PM_uMYIAAAAJ": {
+    "affiliation": "University of Hong Kong",
+    "location": {
+      "city": "Pok Fu Lam",
+      "institution": "University of Hong Kong",
+      "lat": 22.26861,
+      "lng": 114.12924,
+      "ror": "https://ror.org/02zhqgq86"
+    },
+    "name": "Ngai Wong"
+  },
+  "iJlC5mMAAAAJ": {
+    "affiliation": "HK Polytechnic University",
+    "location": {
+      "city": "Hong Kong",
+      "institution": "Hong Kong Polytechnic University",
+      "lat": 22.27832,
+      "lng": 114.17469,
+      "ror": "https://ror.org/0030zas98"
+    },
+    "name": "Hongxia Yang"
+  },
+  "lZAYGJoAAAAJ": {
+    "affiliation": "University of Tokyo",
+    "location": {
+      "city": "Tokyo",
+      "institution": "The University of Tokyo",
+      "lat": 35.6895,
+      "lng": 139.69171,
+      "ror": "https://ror.org/057zh3y96"
+    },
+    "name": "Hideki Nakayama"
+  },
+  "zZ8lS-UAAAAJ": {
+    "affiliation": "UC Santa Barbara",
+    "location": {
+      "city": "Santa Barbara",
+      "institution": "University of California, Santa Barbara",
+      "lat": 34.42083,
+      "lng": -119.69819,
+      "ror": "https://ror.org/02t274463"
+    },
+    "name": "Yupeng Su"
+  }
+}
